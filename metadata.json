@@ -1,0 +1,8 @@
+{
+  "name": "Electronic",
+  "description": "A premium, high-performance electronics affiliate and technology blog platform featuring smartphones, laptops, and smart gadgets with advanced filtering and SEO optimization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
